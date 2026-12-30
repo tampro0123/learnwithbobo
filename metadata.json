@@ -1,0 +1,6 @@
+{
+  "name": "Vương Quốc Bé Yêu – Little Learning World",
+  "description": "Thế giới trò chơi giáo dục tương tác đáng yêu cho bé 3–5 tuổi: học đếm số, cộng trừ, màu sắc, bảng chữ cái tiếng Việt, vị trí không gian và rèn luyện tư duy cùng gấu Bobo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
